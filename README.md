@@ -2,7 +2,7 @@
 
 I'm a full-stack product engineer, and I build the tools I want to build with.
 I'm building **[Chitváài](https://chitvaai.com)**: AI-native tools that keep people at the centre of their own thinking. Its first product, [Chitváài Map](https://app.chitvaai.com), turns a live conversation into an editable visual map.
-Before that, I spent four years building **Vinyl Equity**'s transfer-agent platform from inception (share transfers, corporate actions and KYC), across the frontend and backend.
+Before that, I spent four years at **Vinyl Equity** building a fintech platform from inception, across the frontend and backend.
 These days I'm also exploring **harness engineering for coding agents**.
 
 **Portfolio:** [pj-25.github.io](https://pj-25.github.io) · **Start here:** [Chitváài](https://github.com/chitva-ai/chitva-ai) · [JavaServerClientAPI](https://github.com/pj-25/JavaServerClientAPI) → [Gameholic](https://github.com/pj-25/Gameholic) · [graphicsAI 3D Editor](https://github.com/pj-25/graphicsAI-3D-Editor) · [The Odyssey Voyage](https://github.com/pj-25/the-odyssey-experience)
@@ -16,7 +16,7 @@ These days I'm also exploring **harness engineering for coding agents**.
 | 2020 | Algorithms and networking in C; ciphers; first NLP and automation experiments | [InformationSecurity](https://github.com/pj-25/InformationSecurity) |
 | 2021 | A networking library, then a game platform built on it; chitChat on desktop, web and Android | [JSC](https://github.com/pj-25/JavaServerClientAPI), [Gameholic](https://github.com/pj-25/Gameholic), [chitChat](https://github.com/pj-25/chitChatDesktopApp) |
 | 2021–22 | Real-time 3D in the browser (graphicsAI team project) | [graphicsAI 3D Editor](https://github.com/pj-25/graphicsAI-3D-Editor), [threepp](https://www.npmjs.com/package/threepp) |
-| 2022–2026 | Product engineering in fintech: a transfer-agent platform from inception (Vinyl Equity) | professional work, not public |
+| 2022–2026 | Product engineering in fintech: a greenfield platform from inception | professional work, not public |
 | 2026 | Procedural 3D worlds; a personal agentic OS on Claude Code | [The Odyssey Voyage](https://github.com/pj-25/the-odyssey-experience) |
 | Nov 2026 → now | Chitváài: an AI-native, local-first product built in the open | [Chitváài](https://github.com/chitva-ai/chitva-ai), [Chitváài Map](https://app.chitvaai.com) |
 </details>
