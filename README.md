@@ -2,7 +2,7 @@
 
 I'm a full-stack product engineer, and I build the tools I want to build with.
 I'm building **[Chitváài](https://chitvaai.com)**: AI-native tools that keep people at the centre of their own thinking. Its first product, [Chitváài Map](https://app.chitvaai.com), turns a live conversation into an editable visual map.
-Before that, I spent four years building **Vinyl Equity**'s transfer-agent platform from inception (share transfers, corporate actions and KYC), across the frontend and backend. Morgan Stanley agreed to acquire Vinyl in November 2026.
+Before that, I spent four years building **Vinyl Equity**'s transfer-agent platform from inception (share transfers, corporate actions and KYC), across the frontend and backend.
 These days I'm also exploring **harness engineering for coding agents**.
 
 **Portfolio:** [pj-25.github.io](https://pj-25.github.io) · **Start here:** [Chitváài](https://github.com/chitva-ai/chitva-ai) · [JavaServerClientAPI](https://github.com/pj-25/JavaServerClientAPI) → [Gameholic](https://github.com/pj-25/Gameholic) · [graphicsAI 3D Editor](https://github.com/pj-25/graphicsAI-3D-Editor) · [The Odyssey Voyage](https://github.com/pj-25/the-odyssey-experience)
